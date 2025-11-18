@@ -188,9 +188,7 @@ function Home() {
                     ? "bg-red-500"
                     : "bg-primary-100"
                 }
-
               />
-
               <CardRow
                 label="Right side snoring"
                 value={recentfieldTwoValue}
@@ -200,7 +198,6 @@ function Home() {
                     : "bg-primary-100"
                 }
               />
-
               <CardRow
                 label="Average snoring"
                 value={recentfieldThreeValue}
